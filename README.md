@@ -1,36 +1,172 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# GitHub Weekly Agent
 
-## Getting Started
+GitHub Weekly Agent is a Next.js application that collects trending open-source repositories from GitHub, summarizes them in Chinese with DeepSeek, archives the results, and displays weekly reports in a browsable web UI.
 
-First, run the development server:
+## Features
+
+- Fetches repositories created in the last 7 days and ranks them by `stars`
+- Generates structured Chinese summaries with DeepSeek
+- Saves each weekly report as both `JSON` and `Markdown`
+- Provides a dashboard plus archive/detail pages for report browsing
+- Supports manual report generation and scheduled automation with GitHub Actions
+- Optionally pushes weekly summaries to WeChat through PushPlus
+
+## Tech Stack
+
+- `Next.js 16`
+- `TypeScript`
+- `React 19`
+- `GitHub REST API`
+- `DeepSeek Chat API`
+- `Zod`
+- `GitHub Actions`
+
+## Project Structure
+
+```text
+src/
+  app/
+    api/
+    reports/
+  lib/
+    github.ts
+    weekly-report-agent.ts
+    report-storage.ts
+    archive-weekly-report.ts
+    push-notification.ts
+scripts/
+  archive-weekly-report.ts
+data/
+  reports/
+.github/
+  workflows/
+```
+
+## How It Works
+
+1. Fetch candidate repositories from the GitHub Search API
+2. Normalize repository metadata into the app's internal schema
+3. Send repository data to DeepSeek for structured Chinese summaries
+4. Validate the AI output and repair malformed JSON when needed
+5. Save the report to `data/reports/*.json` and `data/reports/*.md`
+6. Display the latest preview and archived reports in the web app
+7. Optionally send the summary to WeChat through PushPlus
+
+## Local Development
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Create `.env.local`:
+
+```env
+GITHUB_TOKEN=your_github_token
+DEEPSEEK_API_KEY=your_deepseek_api_key
+DEEPSEEK_MODEL=deepseek-v4-flash
+DEEPSEEK_BASE_URL=https://api.deepseek.com
+PUSHPLUS_TOKEN=your_pushplus_token
+```
+
+Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- `http://localhost:3000/`
+- `http://localhost:3000/reports`
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Scripts
 
-## Learn More
+Start development:
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run dev
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Lint:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+npm run lint
+```
 
-## Deploy on Vercel
+Generate and archive the current weekly report:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```bash
+npm run archive:weekly
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Report Output
+
+Reports are stored in:
+
+- `data/reports/*.json`
+- `data/reports/*.md`
+
+You can browse them in the UI:
+
+- `/reports`
+- `/reports/[id]`
+
+## GitHub Actions Automation
+
+The repository includes:
+
+- `.github/workflows/weekly-report.yml`
+
+The workflow supports both:
+
+- `workflow_dispatch`
+- weekly scheduled execution
+
+The current schedule is:
+
+- `0 1 * * 1`
+
+This corresponds to:
+
+- `Monday 01:00 UTC`
+- `Monday 09:00 China Standard Time`
+
+### Required GitHub Actions Secrets
+
+Add these secrets in your repository settings:
+
+- `GITHUB_TOKEN_FOR_AGENT`
+- `DEEPSEEK_API_KEY`
+- `DEEPSEEK_MODEL`
+- `DEEPSEEK_BASE_URL`
+- `PUSHPLUS_TOKEN`
+
+Recommended values:
+
+- `DEEPSEEK_MODEL=deepseek-v4-flash`
+- `DEEPSEEK_BASE_URL=https://api.deepseek.com`
+
+## WeChat Push
+
+The project supports optional WeChat notification delivery through PushPlus.
+
+To enable it:
+
+1. Create a PushPlus account
+2. Get your PushPlus token
+3. Set `PUSHPLUS_TOKEN` in `.env.local`
+4. Add `PUSHPLUS_TOKEN` to GitHub Actions secrets if you want scheduled pushes
+
+After that, every successful archive run can send a weekly summary to WeChat.
+
+## Notes
+
+- The current ranking rule is an MVP strategy: repositories created within the last 7 days, sorted by `stars`
+- A future version can switch to a true "weekly star growth" ranking by storing daily snapshots
+- AI output is validated and retried through a JSON-repair fallback to improve automation stability
+
+## License
+
+MIT

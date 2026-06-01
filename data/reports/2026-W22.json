@@ -1,0 +1,326 @@
+{
+  "id": "2026-W22",
+  "weekId": "2026-W22",
+  "generatedAt": "2026-05-31T15:54:56.090Z",
+  "query": "created:>=2026-05-24 stars:>20 fork:false archived:false",
+  "provider": "DeepSeek API",
+  "model": "deepseek-v4-flash",
+  "repos": [
+    {
+      "id": 1251263546,
+      "name": "guizang-social-card-skill",
+      "fullName": "op7418/guizang-social-card-skill",
+      "description": "🪧 Claude Code / Codex skill — generate Xiaohongshu carousels & WeChat 21:9+1:1 cover pairs. Editorial × Swiss visual systems, 28 layouts, 10 themes, single-file HTML → PNG. 小红书图文 + 公众号封面对",
+      "htmlUrl": "https://github.com/op7418/guizang-social-card-skill",
+      "stargazersCount": 1956,
+      "language": "HTML",
+      "createdAt": "2026-05-27T12:05:05Z",
+      "updatedAt": "2026-05-31T15:54:01Z",
+      "owner": {
+        "login": "op7418",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/13505770?v=4"
+      }
+    },
+    {
+      "id": 1251775733,
+      "name": "ian-xiaohei-illustrations",
+      "fullName": "helloianneo/ian-xiaohei-illustrations",
+      "description": "中文小黑怪诞正文配图生成 Skill | 16:9 白底手绘 | 少量红橙蓝批注 | Codex Skill",
+      "htmlUrl": "https://github.com/helloianneo/ian-xiaohei-illustrations",
+      "stargazersCount": 1366,
+      "language": null,
+      "createdAt": "2026-05-27T22:47:56Z",
+      "updatedAt": "2026-05-31T15:43:28Z",
+      "owner": {
+        "login": "helloianneo",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/89686060?v=4"
+      }
+    },
+    {
+      "id": 1248194723,
+      "name": "OpenLogi",
+      "fullName": "AprilNEA/OpenLogi",
+      "description": "⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID++. No account, no telemetry.",
+      "htmlUrl": "https://github.com/AprilNEA/OpenLogi",
+      "stargazersCount": 887,
+      "language": "Rust",
+      "createdAt": "2026-05-24T10:10:36Z",
+      "updatedAt": "2026-05-31T15:54:20Z",
+      "owner": {
+        "login": "AprilNEA",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/37977109?v=4"
+      }
+    },
+    {
+      "id": 1252289708,
+      "name": "gemini-web2api",
+      "fullName": "Sophomoresty/gemini-web2api",
+      "description": "Convert Google Gemini web into OpenAI-compatible API. Zero auth, cross-platform, single file.",
+      "htmlUrl": "https://github.com/Sophomoresty/gemini-web2api",
+      "stargazersCount": 803,
+      "language": "Python",
+      "createdAt": "2026-05-28T11:25:55Z",
+      "updatedAt": "2026-05-31T15:53:58Z",
+      "owner": {
+        "login": "Sophomoresty",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/94944221?v=4"
+      }
+    },
+    {
+      "id": 1252583707,
+      "name": "SenPaiScanner",
+      "fullName": "MatinSenPai/SenPaiScanner",
+      "description": "A light-weight scanner for Cloudflare IPs, written in Golang",
+      "htmlUrl": "https://github.com/MatinSenPai/SenPaiScanner",
+      "stargazersCount": 748,
+      "language": "Go",
+      "createdAt": "2026-05-28T17:02:54Z",
+      "updatedAt": "2026-05-31T15:52:21Z",
+      "owner": {
+        "login": "MatinSenPai",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/99926753?v=4"
+      }
+    },
+    {
+      "id": 1255180606,
+      "name": "odysseus",
+      "fullName": "pewdiepie-archdaemon/odysseus",
+      "description": "Self-hosted AI workspace.",
+      "htmlUrl": "https://github.com/pewdiepie-archdaemon/odysseus",
+      "stargazersCount": 711,
+      "language": "JavaScript",
+      "createdAt": "2026-05-31T14:05:51Z",
+      "updatedAt": "2026-05-31T15:54:40Z",
+      "owner": {
+        "login": "pewdiepie-archdaemon",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/229018391?v=4"
+      }
+    },
+    {
+      "id": 1250957639,
+      "name": "vibecode-pro-max-kit",
+      "fullName": "withkynam/vibecode-pro-max-kit",
+      "description": "Your AI forgets. This remembers. Spec-driven coding harness for vibecoders, product owners, CEOs and real builders — self-improving context memory, 12 agents, 32 skills. Kills context rot, ships features, not spaghetti. Claude Code & Codex. Any stack. 30 seconds",
+      "htmlUrl": "https://github.com/withkynam/vibecode-pro-max-kit",
+      "stargazersCount": 656,
+      "language": "JavaScript",
+      "createdAt": "2026-05-27T05:46:25Z",
+      "updatedAt": "2026-05-31T15:54:38Z",
+      "owner": {
+        "login": "withkynam",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/85094695?v=4"
+      }
+    },
+    {
+      "id": 1251186402,
+      "name": "GordenPPTSkill",
+      "fullName": "GordenSun/GordenPPTSkill",
+      "description": "AI-friendly PPT builder skill: 17 hand-polished Chinese PPTX templates + non-destructive text-only editing tools (python-pptx based). Pick a template, write edits.json, build a real .pptx with the layout intact. Personal/research use only.",
+      "htmlUrl": "https://github.com/GordenSun/GordenPPTSkill",
+      "stargazersCount": 655,
+      "language": "Python",
+      "createdAt": "2026-05-27T10:25:58Z",
+      "updatedAt": "2026-05-31T15:54:36Z",
+      "owner": {
+        "login": "GordenSun",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/3281492?v=4"
+      }
+    },
+    {
+      "id": 1249107749,
+      "name": "adhd",
+      "fullName": "UditAkhourii/adhd",
+      "description": "ADHD — a skill for coding agents. Tree-of-thought with pruning, built on the Claude & Codex Agent SDK. Fans out parallel divergent thoughts under different cognitive frames, scores, prunes traps, deepens the survivors. The no-brainer skill for creative and interdisciplinary work.",
+      "htmlUrl": "https://github.com/UditAkhourii/adhd",
+      "stargazersCount": 640,
+      "language": "TypeScript",
+      "createdAt": "2026-05-25T11:06:35Z",
+      "updatedAt": "2026-05-31T15:14:07Z",
+      "owner": {
+        "login": "UditAkhourii",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/156824020?v=4"
+      }
+    },
+    {
+      "id": 1252751767,
+      "name": "pi-dynamic-workflows",
+      "fullName": "Michaelliv/pi-dynamic-workflows",
+      "description": "No repository description was provided.",
+      "htmlUrl": "https://github.com/Michaelliv/pi-dynamic-workflows",
+      "stargazersCount": 622,
+      "language": "TypeScript",
+      "createdAt": "2026-05-28T20:46:15Z",
+      "updatedAt": "2026-05-31T15:33:35Z",
+      "owner": {
+        "login": "Michaelliv",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/13676242?v=4"
+      }
+    }
+  ],
+  "summary": {
+    "weeklyOverview": "本周 GitHub 热门项目集中在 AI 辅助创作工具与开发者效率提升领域，多个项目围绕 Claude/Codex 技能、自媒体内容生成、外设控制等场景推出实用工具。",
+    "selectionLogic": "选取本周（2026-05-24至2026-05-31）期间 star 增长最快、关注度最高的 10 个开源项目，涵盖 AI 技能、内容创作、系统工具等方向，兼顾技术新颖性与实用价值。",
+    "projects": [
+      {
+        "fullName": "op7418/guizang-social-card-skill",
+        "oneLineSummary": "生成小红书轮播图与公众号封面的 Claude/Codex 技能，支持 28 种布局与 10 种主题。",
+        "whyItMatters": "自媒体创作者可直接用自然语言描述需求，快速生成社交媒体卡片，无需手动设计。",
+        "beginnerTakeaway": "学习如何用 AI 技能（skill）简化重复性设计工作，适合内容创作者。",
+        "techTags": [
+          "HTML",
+          "Claude Code",
+          "Codex"
+        ],
+        "useCases": [
+          "生成小红书图文",
+          "生成公众号封面",
+          "批量制作社交媒体卡片"
+        ]
+      },
+      {
+        "fullName": "helloianneo/ian-xiaohei-illustrations",
+        "oneLineSummary": "生成中文小黑怪诞风格配图的 Codex Skill，输出 16:9 白底手绘插画。",
+        "whyItMatters": "提供一种独特的怪诞插画风格，可快速为文章或演示配图，增强视觉趣味性。",
+        "beginnerTakeaway": "了解如何通过 AI skill 定制绘画风格，拓展创意表达。",
+        "techTags": [
+          "AI Skill",
+          "插画",
+          "Codex"
+        ],
+        "useCases": [
+          "文章配图",
+          "演示插图",
+          "自媒体视觉素材"
+        ]
+      },
+      {
+        "fullName": "AprilNEA/OpenLogi",
+        "oneLineSummary": "用 Rust 开发的罗技鼠标本地替代驱动，支持按键重映射、DPI 调节，无需联网。",
+        "whyItMatters": "提供开源、隐私友好的罗技设备控制方案，避免原厂软件的臃肿和遥测。",
+        "beginnerTakeaway": "Rust 编写的硬件控制工具，可学习 HID 通信与跨平台驱动开发。",
+        "techTags": [
+          "Rust",
+          "HID",
+          "鼠标驱动"
+        ],
+        "useCases": [
+          "鼠标按键自定义",
+          "DPI 调节",
+          "SmartShift 配置"
+        ]
+      },
+      {
+        "fullName": "Sophomoresty/gemini-web2api",
+        "oneLineSummary": "将 Google Gemini 网页版转换为兼容 OpenAI 的 API，单文件部署，无需认证。",
+        "whyItMatters": "让开发者零成本接入 Gemini 模型，兼容现有 OpenAI 生态工具。",
+        "beginnerTakeaway": "学习如何用 Python 快速搭建代理 API 服务，适用于 AI 应用集成。",
+        "techTags": [
+          "Python",
+          "Gemini",
+          "API"
+        ],
+        "useCases": [
+          "AI 聊天机器人后端",
+          "多模型集成测试",
+          "个人 AI 助手搭建"
+        ]
+      },
+      {
+        "fullName": "MatinSenPai/SenPaiScanner",
+        "oneLineSummary": "用 Go 编写的轻量级 Cloudflare IP 扫描器。",
+        "whyItMatters": "提供高效、低资源的 IP 扫描工具，适用于网络质量测试或代理优化。",
+        "beginnerTakeaway": "Go 语言网络编程实践，理解 IP 扫描原理。",
+        "techTags": [
+          "Go",
+          "网络扫描",
+          "Cloudflare"
+        ],
+        "useCases": [
+          "CDN IP 优选",
+          "网络延迟测试",
+          "代理节点筛选"
+        ]
+      },
+      {
+        "fullName": "pewdiepie-archdaemon/odysseus",
+        "oneLineSummary": "自托管的 AI 工作空间，可运行多种 AI 任务。",
+        "whyItMatters": "提供一个私有部署的 AI 环境，用户掌握数据与计算控制权。",
+        "beginnerTakeaway": "了解自托管 AI 平台的基本概念，适合希望私有化 AI 服务的用户。",
+        "techTags": [
+          "JavaScript",
+          "自托管",
+          "AI 工作空间"
+        ],
+        "useCases": [
+          "私有 AI 助手",
+          "任务自动化",
+          "数据隐私保护"
+        ]
+      },
+      {
+        "fullName": "withkynam/vibecode-pro-max-kit",
+        "oneLineSummary": "为 AI 编程助手提供持久记忆与多智能体协作的工具包，解决上下文丢失问题。",
+        "whyItMatters": "改善 AI 编程体验，通过记忆与技能组合减少重复描述，提升编码效率。",
+        "beginnerTakeaway": "了解如何利用 AI 技能防止上下文丢失，适合频繁使用 AI 辅助的开发者。",
+        "techTags": [
+          "JavaScript",
+          "AI 编程",
+          "记忆管理"
+        ],
+        "useCases": [
+          "AI 辅助开发",
+          "多智能体协作",
+          "项目上下文持久化"
+        ]
+      },
+      {
+        "fullName": "GordenSun/GordenPPTSkill",
+        "oneLineSummary": "AI 友好型 PPT 生成技能，提供 17 个中文模板，通过 JSON 非破坏性编辑。",
+        "whyItMatters": "允许 AI 直接生成可编辑的 PPTX 文件，保留布局完整，适合自动化报告生成。",
+        "beginnerTakeaway": "学习如何用 python-pptx 库与 AI skill 结合，批量制作幻灯片。",
+        "techTags": [
+          "Python",
+          "PPT 生成",
+          "python-pptx"
+        ],
+        "useCases": [
+          "自动化报告",
+          "教学课件生成",
+          "研究演示"
+        ]
+      },
+      {
+        "fullName": "UditAkhourii/adhd",
+        "oneLineSummary": "为编码 Agent 提供思维树与剪枝策略的技能，提升创意与跨学科工作的效率。",
+        "whyItMatters": "模仿多角度思维，通过并行探索与剪枝避免偏离主线，适合复杂问题求解。",
+        "beginnerTakeaway": "了解思维树（Tree-of-Thought）在 AI 编程中的应用，学习如何提升生成质量。",
+        "techTags": [
+          "TypeScript",
+          "思维树",
+          "Agent SDK"
+        ],
+        "useCases": [
+          "复杂代码生成",
+          "创意设计",
+          "多方案比较"
+        ]
+      },
+      {
+        "fullName": "Michaelliv/pi-dynamic-workflows",
+        "oneLineSummary": "动态工作流系统（无详细描述）。",
+        "whyItMatters": "虽描述缺失，但短期内获得高关注，可能涉及工作流自动化新范式。",
+        "beginnerTakeaway": "关注动态工作流的潜在应用，可深入了解 TypeScript 实现的任务编排。",
+        "techTags": [
+          "TypeScript",
+          "工作流",
+          "动态"
+        ],
+        "useCases": [
+          "自动化工作流",
+          "任务编排",
+          "流程管理"
+        ]
+      }
+    ]
+  }
+}
